@@ -120,6 +120,18 @@ const DataTableComponent: React.FC = () => {
           className="custom-datatable"
           selectionMode="multiple"
           dataKey="id"
+          // ADD THE pt PROP RIGHT HERE - between dataKey and >
+          pt={{
+            checkbox: {
+              root: {
+                style: {
+                  '--p-checkbox-active-background': '#3b82f6',
+                  '--p-checkbox-active-border-color': '#3b82f6',
+                  '--p-checkbox-icon-color': '#ffffff'
+                }
+              }
+            }
+          }}
         >
           <Column 
             selectionMode="multiple" 

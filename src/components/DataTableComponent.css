@@ -84,45 +84,6 @@
   background-color: #f8f9fa !important;
 }
 
-.table-container .card .custom-datatable .p-checkbox {
-  width: 18px !important;
-  height: 18px !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-}
-
-.table-container .card .custom-datatable .p-checkbox .p-checkbox-box {
-  width: 18px !important;
-  height: 18px !important;
-  border: 2px solid #ced4da !important;
-  border-radius: 4px !important;
-  background: white !important;
-  transition: all 0.2s !important;
-}
-
-.table-container .card .custom-datatable .p-checkbox .p-checkbox-box.p-highlight {
-  background-color: #3b82f6 !important;
-  border-color: #3b82f6 !important;
-}
-
-.table-container .card .custom-datatable .p-checkbox .p-checkbox-box .p-checkbox-icon {
-  color: white !important;
-  font-size: 12px !important;
-  font-weight: bold !important;
-  display: block !important;
-  visibility: visible !important;
-  opacity: 1 !important;
-}
-
-.table-container .card .custom-datatable .p-checkbox .p-checkbox-box .p-checkbox-icon.pi-check:before {
-  content: "✓" !important;
-  font-family: "PrimeIcons" !important;
-  font-size: 12px !important;
-  font-weight: bold !important;
-  display: block !important;
-  line-height: 1 !important;
-}
 
 .p-selection-column {
   width: 50px !important;

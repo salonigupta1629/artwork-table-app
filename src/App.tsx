@@ -14,13 +14,25 @@ function App() {
       <main>
         <style>
           {`
-            .p-checkbox-box.p-highlight {
+            :root {
+              --p-checkbox-active-background: #3b82f6;
+              --p-checkbox-active-border-color: #3b82f6;
+              --p-checkbox-icon-color: #ffffff;
+            }
+            
+            /* Direct element targeting as backup */
+            .p-checkbox .p-checkbox-box.p-highlight {
               background-color: #3b82f6 !important;
               border-color: #3b82f6 !important;
             }
             
-            .p-checkbox-box.p-highlight .p-checkbox-icon {
+            .p-checkbox .p-checkbox-box.p-highlight .p-checkbox-icon {
               color: white !important;
+            }
+            
+            /* Target SVG if PrimeReact uses it */
+            .p-checkbox .p-checkbox-box.p-highlight .p-checkbox-icon svg {
+              fill: white !important;
             }
           `}
         </style>
